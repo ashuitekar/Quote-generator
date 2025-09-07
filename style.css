@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+  background-color: #7795c9;
+}
+
+#quote {
+  font-size: 20px;
+  font-style: italic;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: rgba(0, 0, 0, 0.801);
+  color: rgb(158, 156, 156);
+  border-radius: 30px;
+  
+}
